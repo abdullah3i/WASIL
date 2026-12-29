@@ -1,0 +1,5439 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {},
+    "·": {},
+    "%@ – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ (%lld)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ (%2$lld)"
+          }
+        }
+      }
+    },
+    "%@ / %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ / %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ × %@ · %@ %@%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ × %2$@ · %3$@ %4$@%%"
+          }
+        }
+      }
+    },
+    "%@: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: %lld%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$lld%%"
+          }
+        }
+      }
+    },
+    "%lld": {},
+    "%lld %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld %2$@"
+          }
+        }
+      }
+    },
+    "%lld items detected": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم استخراج %lld منتج"
+          }
+        }
+      }
+    },
+    "%lld open": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld مفتوحة"
+          }
+        }
+      }
+    },
+    "%lld total": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld إجمالي"
+          }
+        }
+      }
+    },
+    "%lld%%": {},
+    "×%@": {},
+    "2 Days": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يومان"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حول التطبيق"
+          }
+        }
+      }
+    },
+    "Accepted": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مقبول"
+          }
+        }
+      }
+    },
+    "Accepted Quotations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عروض الأسعار المقبولة"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نشط"
+          }
+        }
+      }
+    },
+    "Active Pipeline": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرص النشطة"
+          }
+        }
+      }
+    },
+    "Active Product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتج نشط"
+          }
+        }
+      }
+    },
+    "Active Visit In Progress": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زيارة جارية الآن"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النشاط"
+          }
+        }
+      }
+    },
+    "Activity Overview": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملخص النشاط"
+          }
+        }
+      }
+    },
+    "Add an organization first to start a visit check-in.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف جهة أولاً لبدء تسجيل دخول الزيارة."
+          }
+        }
+      }
+    },
+    "Add attachment": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة مرفق"
+          }
+        }
+      }
+    },
+    "Add Contact": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة جهة اتصال"
+          }
+        }
+      }
+    },
+    "Add line item": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة بند"
+          }
+        }
+      }
+    },
+    "Add Line Item": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة بند"
+          }
+        }
+      }
+    },
+    "Add notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف ملاحظات"
+          }
+        }
+      }
+    },
+    "Add organizations with an address, city, or GPS coordinates to plan routes.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف جهات تحتوي على عنوان أو مدينة أو إحداثيات GPS لتخطيط المسارات."
+          }
+        }
+      }
+    },
+    "Add Product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة منتج"
+          }
+        }
+      }
+    },
+    "Add Product Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة صف منتج"
+          }
+        }
+      }
+    },
+    "Add Row": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة صف"
+          }
+        }
+      }
+    },
+    "Add to Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة للزيارة"
+          }
+        }
+      }
+    },
+    "Add your first organization to get started.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف أول جهة للبدء."
+          }
+        }
+      }
+    },
+    "Add your first product or import a PDF, Word, or Excel catalog.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف أول منتج أو استورد كتالوج PDF أو Word أو Excel مباشرة."
+          }
+        }
+      }
+    },
+    "Add your first product to get started.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف أول منتج للبدء."
+          }
+        }
+      }
+    },
+    "Add your first professional contact.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف أول جهة اتصال مهنية."
+          }
+        }
+      }
+    },
+    "Additional Notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات إضافية"
+          }
+        }
+      }
+    },
+    "Address": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العنوان"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكل"
+          }
+        }
+      }
+    },
+    "Analyzing catalog file...": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جاري تحليل ملف الكتالوج..."
+          }
+        }
+      }
+    },
+    "App language": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لغة التطبيق"
+          }
+        }
+      }
+    },
+    "App Lock (Face ID / Passcode)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قفل التطبيق (Face ID / رمز الدخول)"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المظهر"
+          }
+        }
+      }
+    },
+    "Application": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التطبيق"
+          }
+        }
+      }
+    },
+    "Associated Organizations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجهات المرتبطة"
+          }
+        }
+      }
+    },
+    "Attach PDFs, images, spreadsheets or other documents to an organization or visit.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرفق ملفات PDF أو صور أو جداول بيانات بجهة أو زيارة."
+          }
+        }
+      }
+    },
+    "Attach to": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرفاق إلى"
+          }
+        }
+      }
+    },
+    "Attachments": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرفقات"
+          }
+        }
+      }
+    },
+    "Authenticate with Face ID or Passcode to continue.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقق عبر Face ID أو رمز الدخول للمتابعة."
+          }
+        }
+      }
+    },
+    "Backup failed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل النسخ الاحتياطي"
+          }
+        }
+      }
+    },
+    "Backup restored successfully.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة النسخة الاحتياطية بنجاح."
+          }
+        }
+      }
+    },
+    "Backup saved successfully": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ النسخة الاحتياطية بنجاح"
+          }
+        }
+      }
+    },
+    "Basic Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المعلومات الأساسية"
+          }
+        }
+      }
+    },
+    "Business Address": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عنوان الشركة"
+          }
+        }
+      }
+    },
+    "Business Profile & Goals": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف الشركة والأهداف"
+          }
+        }
+      }
+    },
+    "Call": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
+          }
+        }
+      }
+    },
+    "Capture Current Location (GPS)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقاط موقعي الحالي (GPS)"
+          }
+        }
+      }
+    },
+    "Category": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفئة"
+          }
+        }
+      }
+    },
+    "Change": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير"
+          }
+        }
+      }
+    },
+    "Change Logo": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير الشعار"
+          }
+        }
+      }
+    },
+    "Change Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير الصورة"
+          }
+        }
+      }
+    },
+    "Check In": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل دخول"
+          }
+        }
+      }
+    },
+    "Check Out": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل خروج"
+          }
+        }
+      }
+    },
+    "Check Out & Save Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنهاء الزيارة وحفظها"
+          }
+        }
+      }
+    },
+    "Choose a record": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر سجلاً"
+          }
+        }
+      }
+    },
+    "Choose a wider period or record new field visits.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر فترة أوسع أو سجّل زيارات ميدانية جديدة."
+          }
+        }
+      }
+    },
+    "Choose an organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر جهة"
+          }
+        }
+      }
+    },
+    "Choose File (PDF / Word / Excel / CSV)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ملفاً (PDF / Word / Excel / CSV)"
+          }
+        }
+      }
+    },
+    "Choose Logo": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار شعار"
+          }
+        }
+      }
+    },
+    "Choose Organizations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر الجهات"
+          }
+        }
+      }
+    },
+    "Choose Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار صورة"
+          }
+        }
+      }
+    },
+    "City": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدينة"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح"
+          }
+        }
+      }
+    },
+    "Clients": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العملاء"
+          }
+        }
+      }
+    },
+    "Close": {},
+    "Cloud & Local Backup": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النسخ الاحتياطي السحابي والمحلي"
+          }
+        }
+      }
+    },
+    "Company / Brand Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم الشركة / العلامة التجارية"
+          }
+        }
+      }
+    },
+    "Company Logo": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شعار الشركة"
+          }
+        }
+      }
+    },
+    "Company Profile": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف الشركة"
+          }
+        }
+      }
+    },
+    "Company Profile (PDF Branding)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف الشركة (ترويسة PDF)"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مكتملة"
+          }
+        }
+      }
+    },
+    "Contact": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة الاتصال"
+          }
+        }
+      }
+    },
+    "Contact Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معلومات التواصل"
+          }
+        }
+      }
+    },
+    "Contact Person": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشخص المسؤول"
+          }
+        }
+      }
+    },
+    "Contact Profile": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف جهة الاتصال"
+          }
+        }
+      }
+    },
+    "Contact Role": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دور جهة الاتصال"
+          }
+        }
+      }
+    },
+    "Contacted": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التواصل"
+          }
+        }
+      }
+    },
+    "Contacts": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهات الاتصال"
+          }
+        }
+      }
+    },
+    "Coordinates": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإحداثيات"
+          }
+        }
+      }
+    },
+    "Could not determine your current location. Please try again.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذر تحديد موقعك الحالي. حاول مرة أخرى."
+          }
+        }
+      }
+    },
+    "Could not read backup": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذر قراءة النسخة الاحتياطية"
+          }
+        }
+      }
+    },
+    "Could not read selected photo.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر قراءة الصورة المحددة."
+          }
+        }
+      }
+    },
+    "Create a quotation for an organization and export it as a branded PDF.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنشئ عرض سعر لجهة وصدّره بصيغة PDF احترافية."
+          }
+        }
+      }
+    },
+    "Create Deal": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء فرصة"
+          }
+        }
+      }
+    },
+    "Create Quote": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء عرض سعر"
+          }
+        }
+      }
+    },
+    "Creates a JSON backup containing organizations, contacts, visits, follow-ups, products, sales opportunities and quotations. Record IDs are preserved for restoring relationships.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينشئ نسخة احتياطية JSON تشمل الجهات وجهات الاتصال والزيارات والمتابعات والمنتجات والفرص وعروض الأسعار والمرفقات مع حفظ المعرّفات."
+          }
+        }
+      }
+    },
+    "Custom": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخصص"
+          }
+        }
+      }
+    },
+    "Custom item": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بند مخصص"
+          }
+        }
+      }
+    },
+    "Customer Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بيانات العميل"
+          }
+        }
+      }
+    },
+    "Customer Interest": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اهتمام العميل"
+          }
+        }
+      }
+    },
+    "Customer Meeting": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اجتماع عميل"
+          }
+        }
+      }
+    },
+    "Customer Timeline": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل الزمني للعميل"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داكن"
+          }
+        }
+      }
+    },
+    "Data": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البيانات"
+          }
+        }
+      }
+    },
+    "Data & Backup": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البيانات والنسخ الاحتياطي"
+          }
+        }
+      }
+    },
+    "Data & Sync": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البيانات والمزامنة"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التاريخ"
+          }
+        }
+      }
+    },
+    "Deals": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرص"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف"
+          }
+        }
+      }
+    },
+    "Delete Contact?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف جهة الاتصال؟"
+          }
+        }
+      }
+    },
+    "Delete File?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الملف؟"
+          }
+        }
+      }
+    },
+    "Delete Follow-up?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف المتابعة؟"
+          }
+        }
+      }
+    },
+    "Delete Opportunity?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الفرصة البيعية؟"
+          }
+        }
+      }
+    },
+    "Delete Organization?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الجهة؟"
+          }
+        }
+      }
+    },
+    "Delete Product?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف المنتج؟"
+          }
+        }
+      }
+    },
+    "Delete Quotation?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف عرض السعر؟"
+          }
+        }
+      }
+    },
+    "Delete Visit and Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الزيارة والمتابعات"
+          }
+        }
+      }
+    },
+    "Delete Visit?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الزيارة؟"
+          }
+        }
+      }
+    },
+    "Deleted product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتج محذوف"
+          }
+        }
+      }
+    },
+    "Dental Center": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مركز أسنان"
+          }
+        }
+      }
+    },
+    "Dental Clinic": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عيادة أسنان"
+          }
+        }
+      }
+    },
+    "Department": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القسم"
+          }
+        }
+      }
+    },
+    "Deselect All": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء التحديد"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التفاصيل"
+          }
+        }
+      }
+    },
+    "Discount": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخصم"
+          }
+        }
+      }
+    },
+    "Discount %": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسبة الخصم %"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم"
+          }
+        }
+      }
+    },
+    "Draft": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسودة"
+          }
+        }
+      }
+    },
+    "Due Date": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ الاستحقاق"
+          }
+        }
+      }
+    },
+    "Due Date & Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ ووقت الاستحقاق"
+          }
+        }
+      }
+    },
+    "Due Today": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستحقة اليوم"
+          }
+        }
+      }
+    },
+    "Duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتجات المكررة"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل"
+          }
+        }
+      }
+    },
+    "Edit Association": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل الارتباط"
+          }
+        }
+      }
+    },
+    "Edit Contact": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل جهة الاتصال"
+          }
+        }
+      }
+    },
+    "Edit Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل المتابعة"
+          }
+        }
+      }
+    },
+    "Edit Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل الجهة"
+          }
+        }
+      }
+    },
+    "Edit Product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل المنتج"
+          }
+        }
+      }
+    },
+    "Edit Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل الزيارة"
+          }
+        }
+      }
+    },
+    "Email": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البريد"
+          }
+        }
+      }
+    },
+    "Email Address": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البريد الإلكتروني"
+          }
+        }
+      }
+    },
+    "End Date & Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ ووقت الانتهاء"
+          }
+        }
+      }
+    },
+    "End time cannot be earlier than start time.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن أن يكون وقت الانتهاء قبل وقت البدء."
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "Enter a valid number.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل رقماً صحيحاً."
+          }
+        }
+      }
+    },
+    "Estimated value (SAR)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة التقديرية (ريال)"
+          }
+        }
+      }
+    },
+    "Exists": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موجود"
+          }
+        }
+      }
+    },
+    "Expected close": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ الإغلاق المتوقع"
+          }
+        }
+      }
+    },
+    "Expired": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتهي الصلاحية"
+          }
+        }
+      }
+    },
+    "Export All Data": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير جميع البيانات"
+          }
+        }
+      }
+    },
+    "Export Contacts CSV": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير جهات الاتصال CSV"
+          }
+        }
+      }
+    },
+    "Export CSV": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير CSV"
+          }
+        }
+      }
+    },
+    "Export full backup": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير نسخة احتياطية كاملة"
+          }
+        }
+      }
+    },
+    "Export PDF": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير PDF"
+          }
+        }
+      }
+    },
+    "Export Report": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير التقرير"
+          }
+        }
+      }
+    },
+    "Exports a complete JSON backup of all organizations, contacts, visits, follow-ups, products, deals, quotations, and attachments. Choose Google Drive, iCloud Drive, or any cloud folder directly from iOS Files or Share.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُنشئ نسخة احتياطية كاملة بصيغة JSON تشمل الجهات، جهات الاتصال، الزيارات، المتابعات، المنتجات، الفرص، عروض الأسعار والمرفقات. اختر Google Drive أو iCloud Drive أو أي مجلد سحابي مباشرة من تطبيق الملفات أو قائمة المشاركة."
+          }
+        }
+      }
+    },
+    "Exports organizations, contacts, visits, follow-ups, products and their visit links as CSV-formatted text.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يصدّر الجهات وجهات الاتصال والزيارات والمتابعات والمنتجات بصيغة CSV."
+          }
+        }
+      }
+    },
+    "Extract Arabic & English product names and prices via OCR": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخراج أسماء المنتجات والأسعار بالعربي والإنجليزي تلقائياً"
+          }
+        }
+      }
+    },
+    "Extracting product names, prices, SKUs, and embedded images offline.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جاري استخراج أسماء المنتجات والأسعار والرموز والصور المدمجة محلياً."
+          }
+        }
+      }
+    },
+    "File": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف"
+          }
+        }
+      }
+    },
+    "File description (optional)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وصف الملف (اختياري)"
+          }
+        }
+      }
+    },
+    "File error": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خطأ في الملف"
+          }
+        }
+      }
+    },
+    "Files": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملفات"
+          }
+        }
+      }
+    },
+    "Files are stored locally on this device and included in full JSON backups.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحفظ الملفات محلياً على هذا الجهاز وتُضمّن في النسخ الاحتياطية الكاملة."
+          }
+        }
+      }
+    },
+    "First Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاسم الأول"
+          }
+        }
+      }
+    },
+    "Follow up after visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة بعد الزيارة"
+          }
+        }
+      }
+    },
+    "Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
+          }
+        }
+      }
+    },
+    "Follow-up completed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إنجاز المتابعة"
+          }
+        }
+      }
+    },
+    "Follow-up Date": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ المتابعة"
+          }
+        }
+      }
+    },
+    "Follow-up Date & Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ ووقت المتابعة"
+          }
+        }
+      }
+    },
+    "Follow-up Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاصيل المتابعة"
+          }
+        }
+      }
+    },
+    "Follow-up rescheduled": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تأجيل المتابعة"
+          }
+        }
+      }
+    },
+    "Follow-ups": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المتابعات"
+          }
+        }
+      }
+    },
+    "Follow-ups due": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المتابعات المستحقة"
+          }
+        }
+      }
+    },
+    "From": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "من"
+          }
+        }
+      }
+    },
+    "Full Backup": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة احتياطية كاملة"
+          }
+        }
+      }
+    },
+    "Full backup and restore": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النسخ الاحتياطي والاستعادة"
+          }
+        }
+      }
+    },
+    "Generate and share quotation PDF": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء ومشاركة عرض السعر PDF"
+          }
+        }
+      }
+    },
+    "Good afternoon": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساء الخير"
+          }
+        }
+      }
+    },
+    "Good evening": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساء الخير"
+          }
+        }
+      }
+    },
+    "Good morning": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صباح الخير"
+          }
+        }
+      }
+    },
+    "Google Maps": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرائط Google"
+          }
+        }
+      }
+    },
+    "Government Entity": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة حكومية"
+          }
+        }
+      }
+    },
+    "Government Hospital": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستشفى حكومي"
+          }
+        }
+      }
+    },
+    "GPS": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS"
+          }
+        }
+      }
+    },
+    "Header Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بيانات الترويسة"
+          }
+        }
+      }
+    },
+    "Here's your field activity overview.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إليك ملخص نشاطك الميداني اليوم."
+          }
+        }
+      }
+    },
+    "High": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرتفع"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرئيسية"
+          }
+        }
+      }
+    },
+    "iCloud Active": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud مفعّل"
+          }
+        }
+      }
+    },
+    "iCloud Sync": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزامنة iCloud"
+          }
+        }
+      }
+    },
+    "Import": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد"
+          }
+        }
+      }
+    },
+    "Import (%lld)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد (%lld)"
+          }
+        }
+      }
+    },
+    "Import all as new": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد الكل كمنتجات جديدة"
+          }
+        }
+      }
+    },
+    "Import Catalog": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد كتالوج"
+          }
+        }
+      }
+    },
+    "Import Catalog from File": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد كتالوج من ملف"
+          }
+        }
+      }
+    },
+    "Import file": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد ملف"
+          }
+        }
+      }
+    },
+    "Import from Any Catalog File": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استورد من أي ملف كتالوج"
+          }
+        }
+      }
+    },
+    "Import from iPhone": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد من الآيفون"
+          }
+        }
+      }
+    },
+    "Import Product Catalog": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد كتالوج المنتجات"
+          }
+        }
+      }
+    },
+    "In 3 days": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد 3 أيام"
+          }
+        }
+      }
+    },
+    "In period": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خلال الفترة"
+          }
+        }
+      }
+    },
+    "Inactive": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير نشط"
+          }
+        }
+      }
+    },
+    "Includes overdue": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تشمل متأخرة"
+          }
+        }
+      }
+    },
+    "Interested": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهتم"
+          }
+        }
+      }
+    },
+    "Introduction Visit": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زيارة تعريفية"
+          }
+        }
+      }
+    },
+    "Issue date": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ الإصدار"
+          }
+        }
+      }
+    },
+    "Job details not added": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تُضف تفاصيل الوظيفة"
+          }
+        }
+      }
+    },
+    "Job Title": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المسمى الوظيفي"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغة"
+          }
+        }
+      }
+    },
+    "Last Backup": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آخر نسخة احتياطية"
+          }
+        }
+      }
+    },
+    "Last Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم العائلة"
+          }
+        }
+      }
+    },
+    "Latitude (optional)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خط العرض (اختياري)"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فاتح"
+          }
+        }
+      }
+    },
+    "Line Item Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاصيل البند"
+          }
+        }
+      }
+    },
+    "Line items will be added automatically; edit their unit prices inside the quotation.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستُضاف البنود تلقائياً؛ يمكنك تعديل أسعار الوحدة داخل عرض السعر."
+          }
+        }
+      }
+    },
+    "Link": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربط"
+          }
+        }
+      }
+    },
+    "Link Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربط بجهة"
+          }
+        }
+      }
+    },
+    "Local database": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قاعدة بيانات محلية"
+          }
+        }
+      }
+    },
+    "Local device storage": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التخزين المحلي على الجهاز"
+          }
+        }
+      }
+    },
+    "Local Storage": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخزين محلي"
+          }
+        }
+      }
+    },
+    "Location": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموقع"
+          }
+        }
+      }
+    },
+    "Location access is disabled. Enable it in iPhone Settings to capture GPS coordinates.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خدمة الموقع معطّلة. فعّلها من إعدادات الآيفون لالتقاط إحداثيات GPS."
+          }
+        }
+      }
+    },
+    "Log a new customer interaction": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سجّل زيارة أو تفاعلاً جديداً مع عميل"
+          }
+        }
+      }
+    },
+    "Log Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل زيارة"
+          }
+        }
+      }
+    },
+    "Longitude (optional)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خط الطول (اختياري)"
+          }
+        }
+      }
+    },
+    "Loss Reason": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سبب الخسارة"
+          }
+        }
+      }
+    },
+    "Lost": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خاسرة"
+          }
+        }
+      }
+    },
+    "Low": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منخفض"
+          }
+        }
+      }
+    },
+    "Manage": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إدارة"
+          }
+        }
+      }
+    },
+    "Maps": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخرائط"
+          }
+        }
+      }
+    },
+    "Mark as Completed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديد كمكتملة"
+          }
+        }
+      }
+    },
+    "Mark as Pending": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة كمعلّقة"
+          }
+        }
+      }
+    },
+    "Mark this person as the primary contact for this organization.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعيين هذا الشخص كجهة اتصال رئيسية لهذه الجهة."
+          }
+        }
+      }
+    },
+    "Marked as Pending": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُعيدت كمعلّقة"
+          }
+        }
+      }
+    },
+    "Maximum file size is 25 MB per attachment.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحد الأقصى لحجم الملف هو 25 ميجابايت لكل مرفق."
+          }
+        }
+      }
+    },
+    "Medical Center": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مركز طبي"
+          }
+        }
+      }
+    },
+    "Message Client on WhatsApp": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراسلة العميل عبر واتساب"
+          }
+        }
+      }
+    },
+    "Month": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شهر"
+          }
+        }
+      }
+    },
+    "Monthly Sales Target (SAR)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هدف المبيعات الشهري (ريال)"
+          }
+        }
+      }
+    },
+    "Monthly Targets": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأهداف الشهرية"
+          }
+        }
+      }
+    },
+    "Monthly Visits Target": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هدف الزيارات الشهري"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاسم"
+          }
+        }
+      }
+    },
+    "Negotiation": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاوض"
+          }
+        }
+      }
+    },
+    "New": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جديدة"
+          }
+        }
+      }
+    },
+    "New Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة جديدة"
+          }
+        }
+      }
+    },
+    "New Opportunity": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فرصة جديدة"
+          }
+        }
+      }
+    },
+    "New Org": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة جديدة"
+          }
+        }
+      }
+    },
+    "New Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة جديدة"
+          }
+        }
+      }
+    },
+    "New Product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتج جديد"
+          }
+        }
+      }
+    },
+    "New Quotation": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض سعر جديد"
+          }
+        }
+      }
+    },
+    "New Quote": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض سعر"
+          }
+        }
+      }
+    },
+    "New Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زيارة جديدة"
+          }
+        }
+      }
+    },
+    "Next Step": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخطوة التالية"
+          }
+        }
+      }
+    },
+    "Next week (+7 days)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأسبوع القادم (+7 أيام)"
+          }
+        }
+      }
+    },
+    "No Activity Yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد نشاط بعد"
+          }
+        }
+      }
+    },
+    "No additional organizations available.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد جهات إضافية متاحة."
+          }
+        }
+      }
+    },
+    "No address or coordinates saved": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد عنوان أو إحداثيات محفوظة"
+          }
+        }
+      }
+    },
+    "No available products to add.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد منتجات متاحة للإضافة."
+          }
+        }
+      }
+    },
+    "No contact": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدون جهة اتصال"
+          }
+        }
+      }
+    },
+    "No contact selected": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد جهة اتصال"
+          }
+        }
+      }
+    },
+    "No Contact Selected": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم اختيار جهة اتصال"
+          }
+        }
+      }
+    },
+    "No contacts linked to this organization.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد جهات اتصال مرتبطة بهذه الجهة."
+          }
+        }
+      }
+    },
+    "No Contacts Yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد جهات اتصال"
+          }
+        }
+      }
+    },
+    "No Files": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد ملفات"
+          }
+        }
+      }
+    },
+    "No follow-ups": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد متابعات"
+          }
+        }
+      }
+    },
+    "No follow-ups in this category.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد متابعات في هذا التصنيف."
+          }
+        }
+      }
+    },
+    "No line items. Add products or services to calculate the quotation total.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد بنود. أضف منتجات أو خدمات لحساب إجمالي عرض السعر."
+          }
+        }
+      }
+    },
+    "No Opportunities": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد فرص بيعية"
+          }
+        }
+      }
+    },
+    "No organizations linked yet.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد جهات مرتبطة بعد."
+          }
+        }
+      }
+    },
+    "No Organizations Yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد جهات بعد"
+          }
+        }
+      }
+    },
+    "No pending follow-ups.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد متابعات معلّقة."
+          }
+        }
+      }
+    },
+    "No phone number": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد رقم هاتف"
+          }
+        }
+      }
+    },
+    "No product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدون منتج"
+          }
+        }
+      }
+    },
+    "No products added yet.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تتم إضافة منتجات بعد."
+          }
+        }
+      }
+    },
+    "No products found automatically.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم العثور على منتجات تلقائياً."
+          }
+        }
+      }
+    },
+    "No products recorded for this visit.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد منتجات مسجلة لهذه الزيارة."
+          }
+        }
+      }
+    },
+    "No Products Yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد منتجات بعد"
+          }
+        }
+      }
+    },
+    "No Quotations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد عروض أسعار"
+          }
+        }
+      }
+    },
+    "No Results": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد نتائج"
+          }
+        }
+      }
+    },
+    "No Results Found": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم العثور على نتائج"
+          }
+        }
+      }
+    },
+    "No visits in this period": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد زيارات في هذه الفترة"
+          }
+        }
+      }
+    },
+    "No visits recorded yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تُسجّل زيارات بعد"
+          }
+        }
+      }
+    },
+    "No Visits Yet": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد زيارات بعد"
+          }
+        }
+      }
+    },
+    "Not Discussed": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُناقش"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات"
+          }
+        }
+      }
+    },
+    "Number": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرقم"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسناً"
+          }
+        }
+      }
+    },
+    "Open deals": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فرص مفتوحة"
+          }
+        }
+      }
+    },
+    "Open in Google Maps": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح في خرائط Google"
+          }
+        }
+      }
+    },
+    "Open or Share": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح أو مشاركة"
+          }
+        }
+      }
+    },
+    "Open Route": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح المسار"
+          }
+        }
+      }
+    },
+    "Opportunities": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرص البيعية"
+          }
+        }
+      }
+    },
+    "Opportunity": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرصة البيعية"
+          }
+        }
+      }
+    },
+    "Opportunity name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم الفرصة"
+          }
+        }
+      }
+    },
+    "Order Discussion": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مناقشة طلب"
+          }
+        }
+      }
+    },
+    "Ordered": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم الطلب"
+          }
+        }
+      }
+    },
+    "Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجهة"
+          }
+        }
+      }
+    },
+    "Organization Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم الجهة"
+          }
+        }
+      }
+    },
+    "Organization Type": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوع الجهة"
+          }
+        }
+      }
+    },
+    "Organizations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجهات"
+          }
+        }
+      }
+    },
+    "Other": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أخرى"
+          }
+        }
+      }
+    },
+    "Overdue": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متأخرة"
+          }
+        }
+      }
+    },
+    "PDF, Word, Excel, CSV or Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF أو Word أو Excel أو CSV أو صورة"
+          }
+        }
+      }
+    },
+    "Pending": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معلّقة"
+          }
+        }
+      }
+    },
+    "Pending actions": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهام معلّقة"
+          }
+        }
+      }
+    },
+    "Personal Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المعلومات الشخصية"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهاتف"
+          }
+        }
+      }
+    },
+    "Phone Number": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم الهاتف"
+          }
+        }
+      }
+    },
+    "Pick from Catalog": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر من كتالوج المنتجات"
+          }
+        }
+      }
+    },
+    "Pick from iCloud Drive, Google Drive, or On My iPhone": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر من iCloud Drive أو Google Drive أو ملفات الآيفون"
+          }
+        }
+      }
+    },
+    "Pipeline": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفرص"
+          }
+        }
+      }
+    },
+    "Plan Route": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخطيط مسار"
+          }
+        }
+      }
+    },
+    "Potential value": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة المتوقعة"
+          }
+        }
+      }
+    },
+    "Price": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السعر"
+          }
+        }
+      }
+    },
+    "Primary": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رئيسي"
+          }
+        }
+      }
+    },
+    "Primary Contact": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة الاتصال الرئيسية"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخصوصية"
+          }
+        }
+      }
+    },
+    "Privacy Policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سياسة الخصوصية"
+          }
+        }
+      }
+    },
+    "Private Hospital": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستشفى خاص"
+          }
+        }
+      }
+    },
+    "Private on-device & personal cloud": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خصوصية تامة على جهازك وسحابتك الشخصية"
+          }
+        }
+      }
+    },
+    "Probability": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاحتمالية"
+          }
+        }
+      }
+    },
+    "Product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتج"
+          }
+        }
+      }
+    },
+    "Product Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاصيل المنتج"
+          }
+        }
+      }
+    },
+    "Product Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بيانات المنتج"
+          }
+        }
+      }
+    },
+    "Product Name": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم المنتج"
+          }
+        }
+      }
+    },
+    "Product notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات المنتج"
+          }
+        }
+      }
+    },
+    "Product or service": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتج أو الخدمة"
+          }
+        }
+      }
+    },
+    "Product Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صورة المنتج"
+          }
+        }
+      }
+    },
+    "Product Presentation": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض منتج"
+          }
+        }
+      }
+    },
+    "Products": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتجات"
+          }
+        }
+      }
+    },
+    "Products and services": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتجات والخدمات"
+          }
+        }
+      }
+    },
+    "Products Discussed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتجات المناقشة"
+          }
+        }
+      }
+    },
+    "Products from Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتجات الزيارة"
+          }
+        }
+      }
+    },
+    "Products in This Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنتجات في هذه الزيارة"
+          }
+        }
+      }
+    },
+    "Professional Information": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المعلومات المهنية"
+          }
+        }
+      }
+    },
+    "Professional Notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات مهنية"
+          }
+        }
+      }
+    },
+    "Qty": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكمية"
+          }
+        }
+      }
+    },
+    "Qualified": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤهلة"
+          }
+        }
+      }
+    },
+    "Quantity": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكمية"
+          }
+        }
+      }
+    },
+    "Quotation": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض السعر"
+          }
+        }
+      }
+    },
+    "Quotation number": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم عرض السعر"
+          }
+        }
+      }
+    },
+    "Quotations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عروض الأسعار"
+          }
+        }
+      }
+    },
+    "Quotes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العروض"
+          }
+        }
+      }
+    },
+    "Recent Visits": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أحدث الزيارات"
+          }
+        }
+      }
+    },
+    "Record": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل"
+          }
+        }
+      }
+    },
+    "Record a Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل زيارة"
+          }
+        }
+      }
+    },
+    "Record unavailable": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل غير متوفر"
+          }
+        }
+      }
+    },
+    "Rejected": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرفوض"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة"
+          }
+        }
+      }
+    },
+    "Remove Logo": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة الشعار"
+          }
+        }
+      }
+    },
+    "Remove Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة الصورة"
+          }
+        }
+      }
+    },
+    "Replace all current WASIL data?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استبدال جميع بيانات واصل الحالية؟"
+          }
+        }
+      }
+    },
+    "Replace and Restore": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استبدال البيانات والاستعادة"
+          }
+        }
+      }
+    },
+    "Reporting Period": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفترة الزمنية"
+          }
+        }
+      }
+    },
+    "Reports": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقارير"
+          }
+        }
+      }
+    },
+    "Requested Quote": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طلب عرض سعر"
+          }
+        }
+      }
+    },
+    "Requires Face ID or device passcode whenever WASIL opens or returns from the background.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتطلب Face ID أو رمز دخول الجهاز عند فتح واصل أو العودة إليه."
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة"
+          }
+        }
+      }
+    },
+    "Restore failed": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشلت الاستعادة"
+          }
+        }
+      }
+    },
+    "Restore from backup": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة من نسخة احتياطية"
+          }
+        }
+      }
+    },
+    "Restore from Cloud or Files": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة من السحابة أو الملفات"
+          }
+        }
+      }
+    },
+    "Restoring replaces the current local database. Export a backup first and do not interrupt the restore.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تستبدل الاستعادة قاعدة البيانات المحلية الحالية. صدّر نسخة احتياطية أولاً ولا تقاطع العملية."
+          }
+        }
+      }
+    },
+    "Review & Edit Products": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة وتعديل المنتجات المستخرجة"
+          }
+        }
+      }
+    },
+    "Route Planner": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخطط المسار"
+          }
+        }
+      }
+    },
+    "Routes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المسارات"
+          }
+        }
+      }
+    },
+    "Sales": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المبيعات"
+          }
+        }
+      }
+    },
+    "Sales Discussion": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مناقشة مبيعات"
+          }
+        }
+      }
+    },
+    "SAR": {},
+    "Save": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ"
+          }
+        }
+      }
+    },
+    "Save to iCloud Drive, Google Drive or Files": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ في iCloud Drive أو Google Drive أو الملفات"
+          }
+        }
+      }
+    },
+    "Scan Price List from Photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح قائمة أسعار من الصور"
+          }
+        }
+      }
+    },
+    "Schedule Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جدولة متابعة"
+          }
+        }
+      }
+    },
+    "Scheduled": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مجدولة"
+          }
+        }
+      }
+    },
+    "Scheduled Date": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التاريخ المجدول"
+          }
+        }
+      }
+    },
+    "Search contacts": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث في جهات الاتصال"
+          }
+        }
+      }
+    },
+    "Search files": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث في الملفات"
+          }
+        }
+      }
+    },
+    "Search organizations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث في الجهات"
+          }
+        }
+      }
+    },
+    "Search products": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث في المنتجات"
+          }
+        }
+      }
+    },
+    "Search visits": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث في الزيارات"
+          }
+        }
+      }
+    },
+    "Security": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأمان"
+          }
+        }
+      }
+    },
+    "Select a product": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر منتجاً"
+          }
+        }
+      }
+    },
+    "Select a WASIL JSON backup from iCloud Drive, Google Drive, or Files. Restoring replaces the current local database—export a fresh backup first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ملف نسخة واصل (JSON) من iCloud Drive أو Google Drive أو الملفات. الاستعادة تستبدل البيانات الحالية—احفظ نسخة احتياطية أولاً."
+          }
+        }
+      }
+    },
+    "Select All": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديد الكل"
+          }
+        }
+      }
+    },
+    "Select organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر الجهة"
+          }
+        }
+      }
+    },
+    "Select Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر الجهة"
+          }
+        }
+      }
+    },
+    "Select Organizations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر الجهات"
+          }
+        }
+      }
+    },
+    "Select organizations in order to navigate via Google Maps.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر الجهات بالترتيب لفتح المسار في خرائط Google."
+          }
+        }
+      }
+    },
+    "selected": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محددة"
+          }
+        }
+      }
+    },
+    "Send Backup to Google Drive / Share": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال النسخة إلى Google Drive أو مشاركتها"
+          }
+        }
+      }
+    },
+    "Sent": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُرسل"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات"
+          }
+        }
+      }
+    },
+    "Share PDF": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة PDF"
+          }
+        }
+      }
+    },
+    "Skip duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخطي المكرر"
+          }
+        }
+      }
+    },
+    "SKU": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز المنتج"
+          }
+        }
+      }
+    },
+    "SKU / Reference (optional)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز المنتج / المرجع (اختياري)"
+          }
+        }
+      }
+    },
+    "Snooze": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأجيل"
+          }
+        }
+      }
+    },
+    "Stage": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المرحلة"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدء"
+          }
+        }
+      }
+    },
+    "Start Date & Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ ووقت البدء"
+          }
+        }
+      }
+    },
+    "Start Live Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدء زيارة مباشرة"
+          }
+        }
+      }
+    },
+    "Start Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وقت البدء"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحالة"
+          }
+        }
+      }
+    },
+    "Stay on top of your commitments": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تابع التزاماتك ومواعيدك"
+          }
+        }
+      }
+    },
+    "Storage": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التخزين"
+          }
+        }
+      }
+    },
+    "Subtotal": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المجموع قبل الضريبة"
+          }
+        }
+      }
+    },
+    "Subtotal (SAR)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المبلغ قبل الضريبة (ريال)"
+          }
+        }
+      }
+    },
+    "Supports PDF brochures, Word (.docx), Excel (.xlsx), CSV, text lists, and price-list photos—automatically extracting product names, prices, SKUs, and embedded product images offline.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يدعم ملفات PDF وWord (.docx) وExcel (.xlsx) وCSV والقوائم النصية وصور قوائم الأسعار — يستخرج أسماء المنتجات والأسعار والرموز والصور المدمجة تلقائياً أوفلاين."
+          }
+        }
+      }
+    },
+    "Sync Status": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حالة المزامنة"
+          }
+        }
+      }
+    },
+    "Syncs your WASIL records privately across your Apple devices using your iCloud account. Restart WASIL after changing this setting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يزامن بيانات واصل بشكل خاص عبر أجهزتك من أبل باستخدام حساب iCloud الخاص بك. أعد تشغيل التطبيق بعد تغيير هذا الخيار."
+          }
+        }
+      }
+    },
+    "System": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النظام"
+          }
+        }
+      }
+    },
+    "Tasks": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المهام"
+          }
+        }
+      }
+    },
+    "Tax": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الضريبة"
+          }
+        }
+      }
+    },
+    "Tax %": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسبة الضريبة %"
+          }
+        }
+      }
+    },
+    "Technical Support": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دعم فني"
+          }
+        }
+      }
+    },
+    "The selected file exceeds the 25 MB attachment limit.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حجم الملف المحدد يتجاوز الحد الأقصى للمرفقات (25 ميجابايت)."
+          }
+        }
+      }
+    },
+    "Theme": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المظهر"
+          }
+        }
+      }
+    },
+    "These details and your logo appear automatically at the top of every exported quotation and activity report PDF.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تظهر هذه البيانات وشعارك تلقائياً في أعلى كل عرض سعر وتقرير نشاط بصيغة PDF."
+          }
+        }
+      }
+    },
+    "This attachment will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف هذا المرفق نهائياً."
+          }
+        }
+      }
+    },
+    "This backup file contains invalid or broken links between records.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحتوي النسخة الاحتياطية على روابط غير صالحة أو مكسورة بين السجلات."
+          }
+        }
+      }
+    },
+    "This backup file version is not supported by this version of WASIL.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إصدار ملف النسخة الاحتياطية غير مدعوم في هذه النسخة من واصل."
+          }
+        }
+      }
+    },
+    "This contact will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف جهة الاتصال نهائياً."
+          }
+        }
+      }
+    },
+    "This deletes current records and restores the selected backup. Make a separate backup first.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيؤدي هذا إلى حذف السجلات الحالية واستعادة النسخة المختارة. احفظ نسخة احتياطية منفصلة أولاً."
+          }
+        }
+      }
+    },
+    "This follow-up will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف هذه المتابعة نهائياً."
+          }
+        }
+      }
+    },
+    "This month": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الشهر"
+          }
+        }
+      }
+    },
+    "This opportunity will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف هذه الفرصة نهائياً."
+          }
+        }
+      }
+    },
+    "This product will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف هذا المنتج نهائياً."
+          }
+        }
+      }
+    },
+    "This quotation and its line items will be permanently deleted.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيتم حذف عرض السعر وجميع بنوده نهائياً."
+          }
+        }
+      }
+    },
+    "This will permanently delete this organization and its linked visits, follow-ups, opportunities, quotations, and attachments.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيؤدي هذا إلى حذف الجهة وجميع الزيارات والمتابعات والفرص وعروض الأسعار والمرفقات المرتبطة بها نهائياً."
+          }
+        }
+      }
+    },
+    "This will permanently delete this visit and its linked follow-ups.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيؤدي هذا إلى حذف هذه الزيارة والمتابعات المرتبطة بها نهائياً."
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوقت"
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العنوان"
+          }
+        }
+      }
+    },
+    "To": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلى"
+          }
+        }
+      }
+    },
+    "Today": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم"
+          }
+        }
+      }
+    },
+    "Tomorrow (+1 day)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غداً (+1 يوم)"
+          }
+        }
+      }
+    },
+    "Top open opportunities": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبرز الفرص المفتوحة"
+          }
+        }
+      }
+    },
+    "Total": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإجمالي"
+          }
+        }
+      }
+    },
+    "Track potential sales deals, stage progress, and expected revenue.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تابع صفقاتك البيعية ومراحلها والإيراد المتوقع."
+          }
+        }
+      }
+    },
+    "Try another search or filter.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جرّب كلمة بحث أو تصفية أخرى."
+          }
+        }
+      }
+    },
+    "Try another search.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جرّب كلمة بحث أخرى."
+          }
+        }
+      }
+    },
+    "Unit Price": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سعر الوحدة"
+          }
+        }
+      }
+    },
+    "Unit price (SAR)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سعر الوحدة (ريال)"
+          }
+        }
+      }
+    },
+    "Unit Price (SAR)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سعر الوحدة (ريال)"
+          }
+        }
+      }
+    },
+    "University": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جامعة"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير معروف"
+          }
+        }
+      }
+    },
+    "Unknown organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة غير معروفة"
+          }
+        }
+      }
+    },
+    "Unknown Organization": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهة غير معروفة"
+          }
+        }
+      }
+    },
+    "Unlink": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فك الارتباط"
+          }
+        }
+      }
+    },
+    "Unlock": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح القفل"
+          }
+        }
+      }
+    },
+    "Unlock WASIL to access your customer and sales data.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح قفل واصل للوصول إلى بيانات العملاء والمبيعات."
+          }
+        }
+      }
+    },
+    "Upcoming": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قادمة"
+          }
+        }
+      }
+    },
+    "Upcoming Follow-ups": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المتابعات القادمة"
+          }
+        }
+      }
+    },
+    "Update existing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديث المنتجات الموجودة"
+          }
+        }
+      }
+    },
+    "Use Share to open this file in a compatible app.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم المشاركة لفتح الملف في تطبيق متوافق."
+          }
+        }
+      }
+    },
+    "Valid until": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صالح حتى"
+          }
+        }
+      }
+    },
+    "Value (SAR)": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة (ريال)"
+          }
+        }
+      }
+    },
+    "VAT Registration Number": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرقم الضريبي (VAT)"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإصدار"
+          }
+        }
+      }
+    },
+    "View all": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الكل"
+          }
+        }
+      }
+    },
+    "Visit": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Check-In": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل دخول زيارة"
+          }
+        }
+      }
+    },
+    "Visit check-in started": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم بدء تسجيل دخول الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Details": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاصيل الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Log": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سجل الزيارات"
+          }
+        }
+      }
+    },
+    "Visit Notes": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Outcome": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نتيجة الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Products": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتجات الزيارة"
+          }
+        }
+      }
+    },
+    "Visit Type": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوع الزيارة"
+          }
+        }
+      }
+    },
+    "Visited": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت زيارتها"
+          }
+        }
+      }
+    },
+    "Visits": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزيارات"
+          }
+        }
+      }
+    },
+    "Visits by Type": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزيارات حسب النوع"
+          }
+        }
+      }
+    },
+    "Visits, follow-ups, deals & quotations": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزيارات والمتابعات والفرص وعروض الأسعار"
+          }
+        }
+      }
+    },
+    "Visits, follow-ups, opportunities, and quotations for this organization will appear here chronologically.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستظهر هنا الزيارات والمتابعات والفرص وعروض الأسعار لهذه الجهة مرتبة زمنياً."
+          }
+        }
+      }
+    },
+    "WASIL": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واصل"
+          }
+        }
+      }
+    },
+    "WASIL Data Export": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير بيانات واصل"
+          }
+        }
+      }
+    },
+    "WASIL does not use third-party servers. Your data stays on your device, in your personal iCloud account, or in backup files you save yourself.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يستخدم واصل أي خوادم خارجية. تبقى بياناتك على جهازك، أو في حساب iCloud الشخصي الخاص بك، أو في ملفات النسخ الاحتياطي التي تحفظها بنفسك."
+          }
+        }
+      }
+    },
+    "WASIL Follow-up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تذكير متابعة — واصل"
+          }
+        }
+      }
+    },
+    "WASIL is Locked": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واصل مقفل"
+          }
+        }
+      }
+    },
+    "WASIL stores app records on this device. Keep backup files in a secure location because they may contain customer contact details.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ تطبيق واصل السجلات محلياً على هذا الجهاز. احفظ ملفات النسخ الاحتياطي في مكان آمن لاحتوائها على بيانات العملاء."
+          }
+        }
+      }
+    },
+    "Website": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموقع الإلكتروني"
+          }
+        }
+      }
+    },
+    "Website & Support": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموقع والدعم الفني"
+          }
+        }
+      }
+    },
+    "Week": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أسبوع"
+          }
+        }
+      }
+    },
+    "Weighted Forecast": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التوقع المرجّح"
+          }
+        }
+      }
+    },
+    "What needs to happen next?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما الخطوة المطلوبة التالية؟"
+          }
+        }
+      }
+    },
+    "WhatsApp": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "واتساب"
+          }
+        }
+      }
+    },
+    "Why was this opportunity lost?": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما سبب خسارة هذه الفرصة؟"
+          }
+        }
+      }
+    },
+    "Won": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رابحة"
+          }
+        }
+      }
+    },
+    "You're all caught up": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت منجز لكل مهامك"
+          }
+        }
+      }
+    },
+    "You're all caught up. Add a follow-up reminder anytime.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد متابعات معلّقة. يمكنك إضافة تذكير متابعة في أي وقت."
+          }
+        }
+      }
+    },
+    "Your latest field activities": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أحدث أنشطتك الميدانية"
+          }
+        }
+      }
+    },
+    "Your PDF report is ready.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقرير PDF جاهز للمشاركة."
+          }
+        }
+      }
+    },
+    "Your performance at a glance": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظرة سريعة على أدائك"
+          }
+        }
+      }
+    },
+    "Your recorded visits will appear here.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستظهر زياراتك المسجلة هنا."
+          }
+        }
+      }
+    },
+    "Your records are stored locally on this device. Export your data regularly and keep the exported file in a secure location.": {
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحفظ سجلاتك محلياً على هذا الجهاز. صدّر بياناتك بانتظام واحفظ الملف في مكان آمن."
+          }
+        }
+      }
+    },
+    "Your visit history will appear here.": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيظهر سجل زياراتك هنا."
+          }
+        }
+      }
+    },
+    "العربية": {
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العربية"
+          }
+        }
+      }
+    },
+    "Company Quotation Form (Template)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قالب عرض السعر الرسمي للشركة"
+          }
+        }
+      }
+    },
+    "Official Quotation Template": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قالب عرض السعر الرسمي"
+          }
+        }
+      }
+    },
+    "Upload & Calibrate Company Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رفع وضبط فورم الشركة"
+          }
+        }
+      }
+    },
+    "Company Quotation Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فورم عرض السعر للشركة"
+          }
+        }
+      }
+    },
+    "No Company Form Saved": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم حفظ فورم للشركة بعد"
+          }
+        }
+      }
+    },
+    "Interactive PDF form (%lld fillable fields detected)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نموذج PDF تفاعلي (تم اكتشاف %lld خانة قابلة للتعبئة)"
+          }
+        }
+      }
+    },
+    "Saved as your official quotation letterhead": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ كورقة عرض السعر الرسمية لشركتك"
+          }
+        }
+      }
+    },
+    "Upload your company's official PDF or letterhead photo once—WASIL will fill it automatically on every quotation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ارفع فورم أو ترويسة شركتك الرسمية (PDF أو صورة) مرة واحدة — وسيعبئها واصل تلقائياً في كل عرض سعر تصدره."
+          }
+        }
+      }
+    },
+    "Official Company Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فورم الشركة الرسمي"
+          }
+        }
+      }
+    },
+    "Use Company Form Automatically": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعبئة فورم الشركة تلقائياً"
+          }
+        }
+      }
+    },
+    "Upload / Replace Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رفع أو استبدال الفورم"
+          }
+        }
+      }
+    },
+    "Upload Company PDF or Image": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رفع ملف PDF أو صورة الفورم"
+          }
+        }
+      }
+    },
+    "Choose Letterhead from Photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار صورة الورقة الرسمية من الصور"
+          }
+        }
+      }
+    },
+    "Remove Company Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف فورم الشركة"
+          }
+        }
+      }
+    },
+    "Company Stamp / Signature (Optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ختم أو توقيع الشركة (اختياري)"
+          }
+        }
+      }
+    },
+    "Add Stamp / Signature": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة ختم / توقيع"
+          }
+        }
+      }
+    },
+    "Change Stamp / Signature": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير الختم / التوقيع"
+          }
+        }
+      }
+    },
+    "Remove Stamp": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة الختم"
+          }
+        }
+      }
+    },
+    "Form Alignment & Margins": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضبط الهوامش وموضع التعبئة"
+          }
+        }
+      }
+    },
+    "Filled Text Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لغة النص المعبّأ"
+          }
+        }
+      }
+    },
+    "Match App": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نفس لغة التطبيق"
+          }
+        }
+      }
+    },
+    "Header Space (Top)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسافة الترويسة (الأعلى)"
+          }
+        }
+      }
+    },
+    "Footer Space (Bottom)": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسافة التذييل (الأسفل)"
+          }
+        }
+      }
+    },
+    "Side Margins": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهوامش الجانبية"
+          }
+        }
+      }
+    },
+    "Repeat letterhead on extra pages": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تكرار ترويسة الشركة في الصفحات الإضافية"
+          }
+        }
+      }
+    },
+    "Live Filled Preview": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معاينة حية للفورم بعد التعبئة"
+          }
+        }
+      }
+    },
+    "Open Full-Screen Preview": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح المعاينة بملء الشاشة"
+          }
+        }
+      }
+    },
+    "Quotation Template": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قالب عرض السعر"
+          }
+        }
+      }
+    },
+    "Sample Filled Quotation": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معاينة نموذج عرض سعر معبّأ"
+          }
+        }
+      }
+    },
+    "Export & Company Form": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التصدير وفورم الشركة"
+          }
+        }
+      }
+    },
+    "Default": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الافتراضي"
+          }
+        }
+      }
+    },
+    "Generate & Preview Quotation PDF": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء ومعاينة عرض السعر PDF"
+          }
+        }
+      }
+    },
+    "Quotation Preview": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معاينة عرض السعر"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

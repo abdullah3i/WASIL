@@ -1,0 +1,21 @@
+# macOS & Xcode
+.DS_Store
+*.swp
+*~.nib
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.moved-aside
+
+# Local media, screenshots & App Store launch assets (kept local)
+Screenshots/
+WebsiteAssets/
+WebsiteProKit/
+AalmuhayaCaseStudy/
+AppStoreLaunchKit/
